@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: AdBlockID
 ! Description: Filter list that specifically removes adverts on Indonesian language websites.
-! Last modified: Fri, 04 Dec 2026 16:30:53 GMT
+! Last modified: Sat, 05 Dec 2026 15:56:11 GMT
 ! Expires: 1 days
 ! Homepage: https://github.com/realodix/AdBlockID
 ! License: https://github.com/realodix/AdBlockID/blob/main/LICENSE
@@ -4866,10 +4866,13 @@ komikdewasa.mom,komikindo.fit,komikindo1.*,komikindo2.*,komikindo3.*,komikindo4.
 ||shngm.id/*.gif
 shinigami.*##.bg-base-card:has(> .flex > .inline > a:has-text(/ads@shinigami./i))
 shinigami.*##.bg-base-card:has(> a > img[alt*="-ad-"])
+shinigami.mx##.strata-stack:has(> [style="--tile-w: 728px;"])
 shinigami.*,shinigamitoon.*##a[target*="blank"]:has(> img)
 /shinigami0\d+\.com/##a[target*="blank"]:has(> img)
+shinigami.*##.fixed[data-state="open"]
 shinigami.*,shinigamitoon.*##+js(aopr, lepopup_vars)
 /shinigami0\d+\.com/##+js(aopr, lepopup_vars)
+shinigami.mx##html, body:style(overflow: auto!important; position: unset!important; scrollbar-width: unset!important; overscroll-behavior: unset!important)
 .webp|$to=layarotaku.id
 layarecchi.best,layarotaku.id,layarwibu.com,nekonime.org,xml-acronym-demystifier.org##.kln
 layarecchi.best,layarotaku.id,layarwibu.com,nekonime.org,xml-acronym-demystifier.org##.video-content > div[style^="position:absolute;"]
