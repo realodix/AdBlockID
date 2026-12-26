@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: AdBlockID
 ! Description: Filter list that specifically removes adverts on Indonesian language websites.
-! Last modified: Wed, 23 Dec 2026 17:04:14 GMT
+! Last modified: Sat, 26 Dec 2026 09:50:05 GMT
 ! Expires: 1 days
 ! Homepage: https://github.com/realodix/AdBlockID
 ! License: https://github.com/realodix/AdBlockID/blob/main/LICENSE
@@ -4682,6 +4682,8 @@ mamsflix.my.id##+js(aost, document.createElement, /runBreak|runAd/)
 ||outbrain.com/outbrain.js$redirect-rule=noop.js,domain=hentai.web.id
 ||quantserve.com/quant.js$redirect-rule=noop.js,domain=hentai.web.id
 @@-ads-banner.$script,domain=kusonime.com
+shirodoujin.com##.site-check-overlay
+shirodoujin.com##[data-site-check]:remove()
 hentaisubindo.net##+js(acs, isBlocked)
 kopajasubs.info##+js(aopr, adAdbLoad)
 komiku.org,sektedoujin.cc##+js(nobab)
